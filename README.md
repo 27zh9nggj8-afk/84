@@ -82,12 +82,13 @@ position:absolute;
 top:0;
 left:0;
 
-width:200%;
+width:100%;
 height:100%;
 
-background-image:url("cabin.jpg");
+background-image:url("https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=800&fit=crop");
 background-size:cover;
-background-repeat:repeat-x;
+background-repeat:no-repeat;
+background-position:center;
 
 animation:move 40s linear infinite;
 }
@@ -144,7 +145,7 @@ height:100%;
 
 display:none;
 
-background-image:url("onsen.jpg");
+background-image:url("https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=1200&h=800&fit=crop");
 background-size:cover;
 background-position:center;
 
